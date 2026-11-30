@@ -20,7 +20,7 @@ const rtcConfig = {
 
 let localStream = null;
 let peerConnection = null;
-let socket = new WebSocket("wss://he-automotive.at");
+let socket = new WebSocket("https://he-automotive.onrender.com/");
 let micEnabled = true;
 let camEnabled = true;
 let isJoined = false;
