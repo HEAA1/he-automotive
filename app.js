@@ -14,13 +14,14 @@ const hangupBtn = document.getElementById('hangupBtn');
 const rtcConfig = {
   iceServers: [
     { urls: 'stun:stun.l.google.com:19302' },
-    { urls: 'stun:stun1.l.google.com:19302' }
+    { urls: 'stun:stun1.l.google.com:19302' },
+    { urls: 'turn:openrelay.inc:3478', username: 'user', credential: 'or_fc9BblhBd3E4xR3j85pCczxRDnA4_zQN' }
   ]
 };
 
 let localStream = null;
 let peerConnection = null;
-let socket = new WebSocket("https://he-automotive.onrender.com/");
+let socket = new WebSocket("wss://he-automotive.at");
 let micEnabled = true;
 let camEnabled = true;
 let isJoined = false;
